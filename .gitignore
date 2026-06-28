@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.log
+.streamlit/secrets.toml
+progress_state.json
+.venv/
+venv/
+env/
+.env
